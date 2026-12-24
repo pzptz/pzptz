@@ -1,4 +1,4 @@
-# Hi, I'm Peter Li
+# Hi! I'm Peter Li
 
 I build audio software where engineering meets music.
 
