@@ -11,8 +11,8 @@ I build audio software where engineering meets music.
 
 | Project | What it is | Tech |
 | --- | --- | --- |
-| [freq-dependent-reverb](https://github.com/pzptz/freq-dependent-reverb) | Reverb with a different decay time per frequency band, plus a tool that measures RT60 per band | Python, NumPy, SciPy |
-| [emissary](https://github.com/pzptz/emissary) | 2D game; I led audio: system architecture, music and sound effects. Stanford CS Department Award | Godot, C# |
+| [freq-dependent-reverb](https://github.com/pzptz/freq-dependent-reverb) | Reverb with a different decay time per frequency band + a tool that measures RT60 per band | Python, NumPy, SciPy |
+| [emissary](https://github.com/pzptz/emissary) | 2D game + recipient of Stanford CS Department Award. I led audio: system architecture, music and sound effects | Godot, C# |
 | [terrabot](https://github.com/pzptz/terrabot) | Discord bot that suggests activities reachable by public transit | Python, Mistral API, OpenStreetMap |
 | [spotify-app](https://github.com/pzptz/spotify-app) | Web app that turns Spotify audio-analysis data into charts | React, Node.js |
 
